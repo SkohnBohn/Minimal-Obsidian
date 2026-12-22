@@ -435,7 +435,6 @@ export default function App() {
             onOpen={(path, name) => {
               if (activeTabId && activeTab?.type === 'note') navigateInTab(activeTabId, name, true)
               else openTab(path, name)
-              setShowSidebar(false)
             }}
           />
         )}
